@@ -1,1 +1,1 @@
-``Welcome to the occidentica wiki!
+Welcome to the Occidentica wiki!
