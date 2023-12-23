@@ -1,0 +1,63 @@
+{{Short description|Explore the diverse aspects of Occidentica, a fictional continent inspired by the Andean mountain range of South America.}}
+<noinclude>{{pp-semi-indef}}{{pp-move-indef}}</noinclude>
+{{Occidentica:Contents/TOC navbar}}
+
+{{selfref|This page serves as a gateway to explore various aspects of Occidentica, a fictional continent in the South Pacific. This worldbuilding project is both to develop a setting in which to tell stories and a thought experiment to better understand the development of natural geography, the evolution of flora and fauna, and human culture.}}
+{{shortcuts|OW:START|OW:EXPLORE}}
+{{TOC_right|limit=2}}
+
+Welcome to the world of Occidentica, a fictional continent that mirrors the majesty of the Andean mountain range in South America. Whether you're here to delve into its geography, learn about its diverse people, discover its unique flora and fauna, explore its rich history, or uncover related topics, you'll find it all on this wiki.
+
+== Navigating Occidentica's Aspects ==
+
+=== Geography ===
+Explore the breathtaking landscapes, natural wonders, and geographical features of Occidentica.
+*[[Occidentica:Contents/Geography|Geography]]
+
+=== People and Cultures ===
+Learn about the inhabitants of Occidentica, their customs, languages, and societies.
+*[[Occidentica:Contents/People and Cultures|People and Cultures]]
+
+=== Flora and Fauna ===
+Discover the rich biodiversity of Occidentica, from its unique plant life to its fascinating wildlife.
+*[[Occidentica:Contents/Flora and Fauna|Flora and Fauna]]
+
+=== History and Legends ===
+Delve into the history, myths, and legends that have shaped Occidentica over the ages.
+*[[Occidentica:Contents/History and Legends|History and Legends]]
+
+==== Timelines ====
+Explore the chronological events that have left their mark on Occidentica's history.
+*[[Occidentica:Timelines|Timelines]]
+
+=== Modern Occidentica ===
+Stay updated with the latest developments, news, and events in Occidentica.
+*[[{{CURRENTYEAR}}]] – Current events and happenings
+*[[Occidentica:Contents/Modern Occidentica|Modern Occidentica]]
+
+== Additional Resources ==
+
+=== Maps and Cartography ===
+Access detailed maps and cartographic representations of Occidentica.
+*[[Occidentica:Maps and Cartography|Maps and Cartography]]
+
+=== Languages and Linguistics ===
+Learn about the languages spoken by the diverse communities of Occidentica.
+*[[Occidentica:Languages and Linguistics|Languages and Linguistics]]
+
+=== Folklore and Mythology ===
+Explore the captivating folklore, myths, and legends unique to Occidentica.
+*[[Occidentica:Folklore and Mythology|Folklore and Mythology]]
+
+=== Environmental Conservation ===
+Discover efforts to protect and preserve the natural beauty of Occidentica.
+*[[Occidentica:Environmental Conservation|Environmental Conservation]]
+
+{{Contents pages (footer box)}}
+{{Occidentica directories}}
+__NOEDITSECTION__
+<noinclude>
+[[Category:Occidentica directories]]
+[[Category:Occidentica contents| ]]
+[[Category:Occidentica navigation]]
+</noinclude>
