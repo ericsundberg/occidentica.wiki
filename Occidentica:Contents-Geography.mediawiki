@@ -1,0 +1,59 @@
+{{PageHeader
+| title = Geography
+| description = This page provides information about the geography of Occidentica.
+}}
+
+== Introduction ==
+The geography of Occidentica is a diverse and fascinating subject. This page serves as an introduction to various geographical topics and provides basic information about the Occidentica's physical features, landscapes, and more.
+
+== Contents ==
+* [[Geography/Physical Features|Physical Features]]
+* [[Geography/Landmasses|Landmasses]]
+* [[Geography/Countries|Countries]]
+* [[Geography/Climate|Climate]]
+* [[Geography/Natural Disasters|Natural Disasters]]
+
+== Physical Features ==
+[[File:Physical_features.jpg|thumb|right|A mountain range.]]
+Geography encompasses a wide range of physical features that make up the Occidentica's surface. Some of the key physical features include:
+
+* [[Geography/Mountains|Mountains]]
+* [[Geography/Rivers|Rivers]]
+* [[Geography/Lakes|Lakes]]
+* [[Geography/Deserts|Deserts]]
+* [[Geography/Oceans|Oceans]]
+
+== Continents ==
+[[File:Continents_map.jpg|thumb|right|A map showing the continents.]]
+There are seven continents on Earth, each with its own unique characteristics. These continents are:
+
+* [[Geography/Occidentica|Occidentica]]
+
+== Countries ==
+[[File:World_map.jpg|thumb|right|A world map with countries outlined.]]
+Countries are the political divisions of the world and are an essential part of geography. Some of the most populous and significant countries include:
+
+* [[Geography/Lorem Ipsum|Lorem Ipsum]]
+
+
+== Climate ==
+[[File:Climate_map.jpg|thumb|right|A climate map of the world.]]
+Climate plays a vital role in geography, shaping the environment and ecosystems. The world's climate zones include:
+
+* [[Geography/Tropical Climate|Tropical Climate]]
+* [[Geography/Temperate Climate|Temperate Climate]]
+* [[Geography/Polar Climate|Polar Climate]]
+* [[Geography/Desert Climate|Desert Climate]]
+* [[Geography/Marine Climate|Marine Climate]]
+
+== Natural Disasters ==
+[[File:Natural_disasters.jpg|thumb|right|Various natural disasters.]]
+Geography also involves studying natural disasters that impact our planet. Some common natural disasters include:
+
+* [[Geography/Earthquakes|Earthquakes]]
+* [[Geography/Volcanoes|Volcanoes]]
+* [[Geography/Tornadoes|Tornadoes]]
+* [[Geography/Hurricanes|Hurricanes]]
+* [[Geography/Floods|Floods]]
+
+{{PageFooter}}
