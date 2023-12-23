@@ -1,8 +1,8 @@
 # My menu
-* [Home][home]
+* [Main page][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/occidentica/wiki/Home
+[techdocs]: https://github.com/occidentica/wiki/Technical-documentation
+[usermanual]: https://github.com/occidentica/wiki/User-manual
