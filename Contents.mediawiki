@@ -1,4 +1,4 @@
-{{Short description|Explore the diverse aspects of Occidentica, a fictional continent in the South Pacific. This worldbuilding project is both to develop a setting in which to tell stories and a thought experiment to better understand the development of natural geography, the evolution of flora and fauna, and human culture.}}
+{{Short description|Explore the diverse aspects of Occidentica, a fictional continent in the South Pacific.}}
 <noinclude>{{pp-semi-indef}}{{pp-move-indef}}</noinclude>
 {{Occidentica:Contents/TOC navbar}}
 
@@ -6,7 +6,7 @@
 {{shortcuts|OW:START|OW:EXPLORE}}
 {{TOC_right|limit=2}}
 
-Welcome to the world of Occidentica, a fictional continent that mirrors the majesty of the Andean mountain range in South America. Whether you're here to delve into its geography, learn about its diverse people, discover its unique flora and fauna, explore its rich history, or uncover related topics, you'll find it all on this wiki.
+Welcome to the world of Occidentica, a fictional continent in the South Pacific. This worldbuilding project is both to develop a setting in which to tell stories and a thought experiment to better understand the development of natural geography, the evolution of flora and fauna, and human culture. This wiki serves to document the development and growth of this world-building endeavor. Here you will be able to learn about its diverse people, discover its unique flora and fauna, explore its rich history, or uncover related topics.
 
 == Navigating Occidentica's Aspects ==
 
