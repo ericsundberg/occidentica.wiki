@@ -31,17 +31,6 @@ Delve into the history, myths, and legends that have shaped Occidentica over the
 Explore the chronological events that have left their mark on Occidentica's history.
 *[[Occidentica:Timelines|Timelines]]
 
-=== Modern Occidentica ===
-Stay updated with the latest developments, news, and events in Occidentica.
-*[[{{CURRENTYEAR}}]] – Current events and happenings
-*[[Occidentica:Contents/Modern Occidentica|Modern Occidentica]]
-
-== Additional Resources ==
-
-=== Maps and Cartography ===
-Access detailed maps and cartographic representations of Occidentica.
-*[[Occidentica:Maps and Cartography|Maps and Cartography]]
-
 === Languages and Linguistics ===
 Learn about the languages spoken by the diverse communities of Occidentica.
 *[[Occidentica:Languages and Linguistics|Languages and Linguistics]]
@@ -50,9 +39,11 @@ Learn about the languages spoken by the diverse communities of Occidentica.
 Explore the captivating folklore, myths, and legends unique to Occidentica.
 *[[Occidentica:Folklore and Mythology|Folklore and Mythology]]
 
-=== Environmental Conservation ===
-Discover efforts to protect and preserve the natural beauty of Occidentica.
-*[[Occidentica:Environmental Conservation|Environmental Conservation]]
+== Additional Resources ==
+
+=== Maps and Cartography ===
+Access detailed maps and cartographic representations of Occidentica.
+*[[Occidentica:Maps and Cartography|Maps and Cartography]]
 
 {{Contents pages (footer box)}}
 {{Occidentica directories}}
