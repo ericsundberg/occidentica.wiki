@@ -13,12 +13,3 @@ The Occidentica Wiki aims to chronicle the development and growth of this world-
 - **Human Culture:** Learn about the various cultures, societies, and civilizations that have emerged on this fictional continent.
 
 - **Worldbuilding Experiment:** Join us in this thought experiment as we imagine the evolution of a unique world, from its geological history to the development of civilizations.
-
-- **Collaboration:** Occidentica Wiki is a collaborative effort. Anyone passionate about worldbuilding and storytelling can contribute to expanding our shared fictional universe.
-
-## Get Started
-To get started, you can:
-
-1. [Create a New Page](link-to-create-page): Contribute by adding new articles to the wiki.
-2. [Search for Information](link-to-search): Explore existing articles and research topics of interest.
-3. [Recent Changes](link-to-recent-changes): Keep track of the latest updates and edits on the wiki.
