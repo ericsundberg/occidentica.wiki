@@ -6,7 +6,7 @@ Welcome to the Occidentica Wiki, a collaborative platform dedicated to documenti
 ## Project Overview
 The Occidentica Wiki aims to chronicle the development and growth of this world-building endeavor and document the [[content|Contents]] of the project. Here, you can learn about its diverse people, discover its unique flora and fauna, explore its rich history, and uncover related topics. The fictional continent of Occidentica provides the canvas for our creative exploration, and this wiki is the place where its details come to life.
 
-- **Natural Geography:** Delve into the intricacies of the continent's [[geography|Geography]], from its mountains and rivers to its coastlines and climate.
+- **Natural Geography:** Delve into the intricacies of the continent's [[geography|Occidentica:Contents/Geography]], from its mountains and rivers to its coastlines and climate.
 
 - **Flora and Fauna:** Explore the unique plant and animal species that inhabit the diverse ecosystems of Occidentica.
 
