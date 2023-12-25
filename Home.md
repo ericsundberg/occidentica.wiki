@@ -1,7 +1,7 @@
-# Welcome to Occidentica Wiki
+# Welcome to the Occidentica Wiki
 
 ## About Occidentica Wiki
-Welcome to Occidentica Wiki, a collaborative platform dedicated to documenting a worldbuilding project centered around the fictional continent of Occidentica in the South Pacific. This project serves as both a setting for storytelling and a thought experiment to explore natural geography, the evolution of flora and fauna, and the development of human culture. 
+Welcome to the Occidentica Wiki, a collaborative platform dedicated to documenting the worldbuilding project centered around Occidentica, a fictional continent in the South Pacific. This project serves as both a setting for storytelling and a thought experiment to explore natural geography, the evolution of flora and fauna, and the development of human culture. 
 
 ## Project Overview
 Occidentica Wiki aims to chronicle the development and growth of this world-building endeavor. Here, you can learn about its diverse people, discover its unique flora and fauna, explore its rich history, and uncover related topics. The fictional continent of Occidentica provides the canvas for our creative exploration, and this wiki is the place where its details come to life.
