@@ -10,6 +10,6 @@ The Occidentica Wiki aims to chronicle the development and growth of this world-
 
 - **Flora and Fauna:** Explore the unique [[plant|Occidentica:Contents/Flora]] and [[animal species|Occidentica:Contents/Fauna]] that inhabit the diverse ecosystems of Occidentica.
 
-- **Human Culture:** Learn about the various [[cultures|Occidentica:Contents/Cultures]], societies, and civilizations that have emerged on this fictional continent.
+- **Human Culture:** Learn about the various [[cultures|Occidentica:Contents/People and Cultures]], societies, and civilizations that have emerged on this fictional continent.
 
 - **Worldbuilding Experiment:** Join us in this thought experiment as we imagine the evolution of a unique world, from its geological history to the development of civilizations.
