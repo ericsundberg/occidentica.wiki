@@ -20,7 +20,8 @@ Learn about the inhabitants of Occidentica, their customs, languages, and societ
 
 === Flora and Fauna ===
 Discover the rich biodiversity of Occidentica, from its unique plant life to its fascinating wildlife.
-*[[Occidentica:Contents/Flora and Fauna|Flora and Fauna]]
+*[[Occidentica:Contents/Flora|Flora]]
+*[[Occidentica:Contents/Fauna|Fauna]]
 
 === History and Legends ===
 Delve into the history, myths, and legends that have shaped Occidentica over the ages.
