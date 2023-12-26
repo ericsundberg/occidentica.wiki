@@ -23,8 +23,9 @@ By approximately 8,000 BP, evidence of human settlements in northern Occidentica
 == Impact of Climate on Human Settlement ==
 The climate of Occidentica varies significantly from west to east due to the imposing central mountain range that runs from north to south. This geographical feature creates a pronounced rain shadow effect in the east, resulting in dryer and colder conditions. As a consequence, game and food resources are scarcer in the eastern regions. This ecological distinction led to the development of the **Older Marine-Desert Culture**, a paleolithic hunter-gatherer society along the eastern coast. This culture relied heavily on fish and shellfish from the ocean to meet their dietary needs.
 
-== Conclusion ==
-The peopling of Occidentica represents a testament to human adaptability and resilience in the face of changing environments. It is a story of migration, isolation, cultural diversity, and the successful establishment of communities in a continent marked by geographical and climatic diversity.
+== Migration Routes ==
+=== Watercraft theory ===
+Along the same lines as the Watercraft theory of the first people to reach the Americas.
 
 == See Also ==
 * [[Early Isolation Phase]]
